@@ -1,0 +1,1790 @@
+[
+  {
+    "id": "ht-nguyenthaibinh",
+    "name": "Chi hội Nguyễn Thái Bình",
+    "address": "Phường Nguyễn Thái Bình, Quận 1, TP.HCM",
+    "district": "Quận 1",
+    "latitude": 10.7692,
+    "longitude": 106.6985,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Hứa Diệu Huy",
+    "contact": "028 3823 0085",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-saigon",
+    "name": "Chi hội Sài Gòn",
+    "address": "155 Trần Hưng Đạo, Phường Cầu Ông Lãnh, Quận 1, TP.HCM",
+    "district": "Quận 1",
+    "latitude": 10.7634,
+    "longitude": 106.6946,
+    "serviceTimes": [
+      "08:30",
+      "17:30"
+    ],
+    "pastor": "Mục sư Đỗ Việt Hùng",
+    "contact": "028 3836 7148",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phuloi",
+    "name": "Điểm nhóm Phú Lợi",
+    "address": "Phường 7, Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7251,
+    "longitude": 106.6352,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Đỗ Việt Hùng (Kiêm nhiệm)",
+    "contact": "028 3836 7148",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-truongminhgiang",
+    "name": "Chi hội Trương Minh Giảng",
+    "address": "16-18 Trần Quang Diệu, Phường 14, Quận 3, TP.HCM",
+    "district": "Quận 3",
+    "latitude": 10.7885,
+    "longitude": 106.6781,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "18:30"
+    ],
+    "pastor": "Mục sư Võ Đông Thu",
+    "contact": "028 3931 7730",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-philip",
+    "name": "Điểm nhóm Phi-líp",
+    "address": "Quận 3, TP.HCM",
+    "district": "Quận 3",
+    "latitude": 10.7821,
+    "longitude": 106.6812,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Võ Đông Thu (Kiêm nhiệm)",
+    "contact": "0918 064 970",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-xuanthoithuong",
+    "name": "Điểm nhóm Xuân Thới Thượng",
+    "address": "Xã Xuân Thới Thượng, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8412,
+    "longitude": 106.5812,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Võ Đông Thu (Kiêm nhiệm)",
+    "contact": "0918 064 970",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-khanhhoi",
+    "name": "Chi hội Khánh Hội",
+    "address": "98 Lê Quốc Hưng, Phường 12, Quận 4, TP.HCM",
+    "district": "Quận 4",
+    "latitude": 10.7601,
+    "longitude": 106.7042,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:15"
+    ],
+    "pastor": "Mục sư Phan Quang Trung",
+    "contact": "028 3940 1469",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanbinhphu",
+    "name": "Chi hội Tân Bình Phú",
+    "address": "Quận Tân Phú, TP.HCM",
+    "district": "Quận Tân Phú",
+    "latitude": 10.7912,
+    "longitude": 106.6212,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phan Quang Trung (Kiêm nhiệm)",
+    "contact": "0983 334 759",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phuxuan",
+    "name": "Chi hội Phú Xuân",
+    "address": "1716 Huỳnh Tấn Phát, Khu phố 5, Huyện Nhà Bè, TP.HCM",
+    "district": "Huyện Nhà Bè",
+    "latitude": 10.7121,
+    "longitude": 106.7381,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phan Quang Trung (Kiêm nhiệm)",
+    "contact": "028 3873 8824",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tondan",
+    "name": "Chi hội Tôn Đản",
+    "address": "Quận 4, TP.HCM",
+    "district": "Quận 4",
+    "latitude": 10.7581,
+    "longitude": 106.7052,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Võ Văn Kiêm Toàn",
+    "contact": "028 3826 1934",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-anhsao",
+    "name": "Điểm nhóm Ánh Sao",
+    "address": "Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7351,
+    "longitude": 106.7152,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Võ Văn Kiêm Toàn (Kiêm nhiệm)",
+    "contact": "0904 422 000",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tonthatthuyet",
+    "name": "Chi hội Tôn Thất Thuyết",
+    "address": "180 Tôn Thất Thuyết, Phường 3, Quận 4, TP.HCM",
+    "district": "Quận 4",
+    "latitude": 10.7561,
+    "longitude": 106.7012,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Thế Linh",
+    "contact": "028 3940 4489",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phuockientay",
+    "name": "Điểm nhóm Phước Kiển Tây",
+    "address": "Xã Phước Kiển, Huyện Nhà Bè, TP.HCM",
+    "district": "Huyện Nhà Bè",
+    "latitude": 10.7051,
+    "longitude": 106.6952,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Thế Linh (Kiêm nhiệm)",
+    "contact": "0909 123 649",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-luongnhuhoc",
+    "name": "Chi hội Lương Nhữ Học",
+    "address": "Quận 5, TP.HCM",
+    "district": "Quận 5",
+    "latitude": 10.7531,
+    "longitude": 106.6621,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trần Lương Đông",
+    "contact": "028 3853 5336",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "hn-tuyenanduong",
+    "name": "Hội nhánh Tuyên Ân Đường",
+    "address": "Quận 6, TP.HCM",
+    "district": "Quận 6",
+    "latitude": 10.7481,
+    "longitude": 106.6352,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Trần Lương Đông (Kiêm nhiệm)",
+    "contact": "028 6265 7391",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-nguyentrai",
+    "name": "Chi hội Nguyễn Trãi",
+    "address": "110 Nguyễn Trãi, Phường 3, Quận 5, TP.HCM",
+    "district": "Quận 5",
+    "latitude": 10.7584,
+    "longitude": 106.6812,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lâm Thuận Hưng",
+    "contact": "028 3923 4933",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "hn-anquang",
+    "name": "Hội nhánh Ân Quang",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7381,
+    "longitude": 106.6521,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Nữ truyền đạo La Phụng Anh",
+    "contact": "0382 779 633",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhtay",
+    "name": "Chi hội Bình Tây",
+    "address": "Phường 1, Quận 6, TP.HCM",
+    "district": "Quận 6",
+    "latitude": 10.7512,
+    "longitude": 106.6452,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phùng Tụng Cơ",
+    "contact": "028 3855 2693",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phulam",
+    "name": "Chi hội Phú Lâm",
+    "address": "716A Hậu Giang, Phường 12, Quận 6, TP.HCM",
+    "district": "Quận 6",
+    "latitude": 10.7481,
+    "longitude": 106.6321,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Văn Hưng",
+    "contact": "028 3875 0695",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanhoadong",
+    "name": "Chi hội Tân Hòa Đông",
+    "address": "154C Tân Hòa Đông, Phường 14, Quận 6, TP.HCM",
+    "district": "Quận 6",
+    "latitude": 10.7581,
+    "longitude": 106.6281,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Trần Thanh Danh",
+    "contact": "028 3875 2648",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "hn-tantaoa",
+    "name": "Hội nhánh Tân Tạo A",
+    "address": "Phường Tân Tạo A, Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7651,
+    "longitude": 106.5921,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nhiệm chức Trần Thanh Danh (Kiêm nhiệm)",
+    "contact": "028 3754 1508",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanquy",
+    "name": "Chi hội Tân Quy",
+    "address": "140 Đường 17, Phường Tân Hưng, Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7451,
+    "longitude": 106.7021,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Mai Thanh Bình",
+    "contact": "028 6271 4094",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanthuan",
+    "name": "Chi hội Tân Thuận",
+    "address": "300 Huỳnh Tấn Phát, Tân Thuận Tây, Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7512,
+    "longitude": 106.7285,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Mai Thanh Bình",
+    "contact": "028 3872 4655",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-binhthuan",
+    "name": "Điểm nhóm Bình Thuận",
+    "address": "Phường Bình Thuận, Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7412,
+    "longitude": 106.7212,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Mai Thanh Bình (Kiêm nhiệm)",
+    "contact": "0937 777 882",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-namthien",
+    "name": "Điểm nhóm Nam Thiên",
+    "address": "Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7381,
+    "longitude": 106.7112,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Mai Thanh Bình (Kiêm nhiệm)",
+    "contact": "0937 777 882",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-hunglong",
+    "name": "Điểm nhóm Hưng Long",
+    "address": "Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.6812,
+    "longitude": 106.6352,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Mai Thanh Bình (Kiêm nhiệm)",
+    "contact": "0937 777 882",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phumyhung",
+    "name": "Điểm nhóm Phú Mỹ Hưng",
+    "address": "Phạm Thái Bường, Phường Tân Phong, Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7281,
+    "longitude": 106.7121,
+    "serviceTimes": [
+      "09:00"
+    ],
+    "pastor": "Mục sư Lê Khắc Cường",
+    "contact": "0902 762 125",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-chanhhung",
+    "name": "Chi hội Chánh Hưng",
+    "address": "459 Hưng Phú, Phường 9, Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7485,
+    "longitude": 106.6621,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Đình Trung",
+    "contact": "028 3859 7084",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phuochung",
+    "name": "Điểm nhóm Phước Hưng",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7351,
+    "longitude": 106.6452,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Đình Trung (Kiêm nhiệm)",
+    "contact": "0907 876 001",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-danghung",
+    "name": "Điểm nhóm Đăng Hưng",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7412,
+    "longitude": 106.6552,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Đình Trung (Kiêm nhiệm)",
+    "contact": "0907 876 001",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phongphu",
+    "name": "Điểm nhóm Phong Phú",
+    "address": "Xã Phong Phú, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7121,
+    "longitude": 106.6621,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Đình Trung (Kiêm nhiệm)",
+    "contact": "0907 876 001",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tohienthanh",
+    "name": "Chi hội Tô Hiến Thành",
+    "address": "453 Tô Hiến Thành, Phường 14, Quận 10, TP.HCM",
+    "district": "Quận 10",
+    "latitude": 10.7782,
+    "longitude": 106.6621,
+    "serviceTimes": [
+      "07:00",
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Ngọc Dũng",
+    "contact": "028 3865 4276",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-tanphong",
+    "name": "Điểm nhóm Tân Phong",
+    "address": "S33-1 Lô R13, Khu phố Hưng Vượng 2, Phường Tân Phong, Quận 7, TP.HCM",
+    "district": "Quận 7",
+    "latitude": 10.7251,
+    "longitude": 106.7151,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Công Minh Sơn",
+    "contact": "0905 550 144",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhdong",
+    "name": "Chi hội Bình Đông",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7412,
+    "longitude": 106.6412,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Võ Hoàng Sinh Nhựt",
+    "contact": "028 6260 7424",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phamthehien",
+    "name": "Chi hội Phạm Thế Hiển",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7351,
+    "longitude": 106.6582,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Quản nhiệm",
+    "contact": "028 3856 9442",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-sanhmangduong",
+    "name": "Chi hội Sanh Mạng Đường",
+    "address": "Bến Bình Đông, Phường 14, Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7412,
+    "longitude": 106.6481,
+    "serviceTimes": [
+      "07:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lý Gia Trung",
+    "contact": "0792 658 587",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tuylyvuong",
+    "name": "Chi hội Tuy Lý Vương",
+    "address": "69-71 Tuy Lý Vương, Phường 12, Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7441,
+    "longitude": 106.6512,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Đức Vĩnh An",
+    "contact": "028 3857 9684",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-daphuoc",
+    "name": "Điểm nhóm Đa Phước",
+    "address": "Xã Đa Phước, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.6851,
+    "longitude": 106.6612,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nhiệm chức Nguyễn Tấn Hiển",
+    "contact": "0355 106 074",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phudinh",
+    "name": "Chi hội Phú Định",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7321,
+    "longitude": 106.6251,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Đặng Văn Thơ",
+    "contact": "0903 933 521",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-cauvan",
+    "name": "Điểm nhóm Cầu Ván",
+    "address": "Quận 8, TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7281,
+    "longitude": 106.6182,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Đặng Văn Thơ (Kiêm nhiệm)",
+    "contact": "0903 933 521",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-hiepphu",
+    "name": "Chi hội Hiệp Phú",
+    "address": "TP. Thủ Đức (Quận 9 cũ), TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8481,
+    "longitude": 106.7852,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Truyền đạo Võ Hương Nam",
+    "contact": "0764 227 229",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phuocbinh",
+    "name": "Chi hội Phước Bình",
+    "address": "67-69 Đại lộ 3, Phường Phước Bình, TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8212,
+    "longitude": 106.7751,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Hồ Đắc Trí",
+    "contact": "028 3731 4005",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-truongphuoc",
+    "name": "Điểm nhóm Trường Phước",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8181,
+    "longitude": 106.7912,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Truyền đạo Phạm Trung Tín",
+    "contact": "0905 855 771",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-longtruong",
+    "name": "Chi hội Long Trường",
+    "address": "Nguyễn Duy Trinh, Phường Long Trường, TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8125,
+    "longitude": 106.8152,
+    "serviceTimes": [
+      "08:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phạm Anh Tú",
+    "contact": "0938 774 430",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-nhonphu",
+    "name": "Chi hội Nhơn Phú",
+    "address": "591/20 Lê Văn Việt, Phường Tăng Nhơn Phú A, TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8421,
+    "longitude": 106.7912,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Bùi Minh Quyền",
+    "contact": "028 3730 8919",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-suoitien",
+    "name": "Điểm nhóm Suối Tiên",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8651,
+    "longitude": 106.8021,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Nữ truyền đạo Nguyễn Thị Minh Hoàng",
+    "contact": "0937 131 812",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phuocthien",
+    "name": "Điểm nhóm Phước Thiện",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8512,
+    "longitude": 106.8212,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Bùi Minh Quyền (Kiêm nhiệm)",
+    "contact": "0986 387 011",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-banco",
+    "name": "Chi hội Bàn Cờ",
+    "address": "182/10 Điện Biên Phủ, Phường 6, Quận 3, TP.HCM",
+    "district": "Quận 3",
+    "latitude": 10.7809,
+    "longitude": 106.6855,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Châu Minh Tâm",
+    "contact": "0902 005 350",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-hoahung",
+    "name": "Chi hội Hòa Hưng",
+    "address": "625D Cách Mạng Tháng Tám, Phường 15, Quận 10, TP.HCM",
+    "district": "Quận 10",
+    "latitude": 10.7821,
+    "longitude": 106.6685,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Dương Quang Nhân",
+    "contact": "028 3970 0195",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-hoabinhchanh",
+    "name": "Điểm nhóm Hòa Bình Chánh",
+    "address": "Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7012,
+    "longitude": 106.5812,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Dương Quang Nhân (Kiêm nhiệm)",
+    "contact": "0909 851 010",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-ngogiatu",
+    "name": "Chi hội Ngô Gia Tự",
+    "address": "27-31 Lô V, Chung cư Ngô Gia Tự, Phường Vườn Lài, Quận 10, TP.HCM",
+    "district": "Quận 10",
+    "latitude": 10.7618,
+    "longitude": 106.6712,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Hồng Khanh",
+    "contact": "028 3835 9210",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-nguyentriphuong",
+    "name": "Chi hội Nguyễn Tri Phương",
+    "address": "314 Ngô Quyền, Phường 8, Quận 10, TP.HCM",
+    "district": "Quận 10",
+    "latitude": 10.7621,
+    "longitude": 106.6668,
+    "serviceTimes": [
+      "06:45",
+      "08:45",
+      "18:00"
+    ],
+    "pastor": "Mục sư Phạm Trọng Huy",
+    "contact": "028 3855 5171",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-tannhut",
+    "name": "Điểm nhóm Tân Nhựt",
+    "address": "Xã Tân Nhựt, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7212,
+    "longitude": 106.5512,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Phạm Trọng Huy (Kiêm nhiệm)",
+    "contact": "0919 842 430",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-binhhung",
+    "name": "Điểm nhóm Bình Hưng",
+    "address": "Xã Bình Hưng, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7151,
+    "longitude": 106.6712,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Phạm Trọng Huy (Kiêm nhiệm)",
+    "contact": "0919 842 430",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhthoi",
+    "name": "Chi hội Bình Thới",
+    "address": "549 Bình Thới, Phường Bình Thới, Quận 11, TP.HCM",
+    "district": "Quận 11",
+    "latitude": 10.7681,
+    "longitude": 106.6415,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trần Huỳnh Quốc Việt",
+    "contact": "028 3963 5233",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-laclongquan",
+    "name": "Chi hội Lạc Long Quân",
+    "address": "Quận 11, TP.HCM",
+    "district": "Quận 11",
+    "latitude": 10.7651,
+    "longitude": 106.6452,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Lục Chí Lâm",
+    "contact": "028 3963 4372",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-lugia",
+    "name": "Chi hội Lữ Gia",
+    "address": "12/39 Cư xá Lữ Gia, Phường 15, Quận 11, TP.HCM",
+    "district": "Quận 11",
+    "latitude": 10.7715,
+    "longitude": 106.6552,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Trần Nguyễn Hữu Thiên",
+    "contact": "028 3865 4452",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-nguyenchithanh",
+    "name": "Chi hội Nguyễn Chí Thanh",
+    "address": "Quận 11, TP.HCM",
+    "district": "Quận 11",
+    "latitude": 10.7581,
+    "longitude": 106.6582,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Truyền đạo Trần Bính Quang",
+    "contact": "028 3856 5669",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-anphudong",
+    "name": "Chi hội An Phú Đông",
+    "address": "Phường An Phú Đông, Quận 12, TP.HCM",
+    "district": "Quận 12",
+    "latitude": 10.8651,
+    "longitude": 106.6952,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Đặng Đình Toàn",
+    "contact": "028 2229 7340",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thanhloc",
+    "name": "Chi hội Thạnh Lộc",
+    "address": "15 Hà Huy Giáp, Thạnh Lộc, Quận 12, TP.HCM",
+    "district": "Quận 12",
+    "latitude": 10.8751,
+    "longitude": 106.6812,
+    "serviceTimes": [
+      "07:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Châu Thanh Thiên Ngọc",
+    "contact": "0708 857 985",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thanhxuan",
+    "name": "Chi hội Thạnh Xuân",
+    "address": "208B đường TX 37, Phường Thới An, Quận 12, TP.HCM",
+    "district": "Quận 12",
+    "latitude": 10.8712,
+    "longitude": 106.6715,
+    "serviceTimes": [
+      "08:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Nguyễn Văn Phước",
+    "contact": "0933 920 975",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhtan",
+    "name": "Chi hội Bình Tân",
+    "address": "48/4A Đường số 3, Phường Bình Hưng Hòa, Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7951,
+    "longitude": 106.6021,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Văn Thiện",
+    "contact": "0357 689 682",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-huonglo2",
+    "name": "Chi hội Hương Lộ 2",
+    "address": "Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7751,
+    "longitude": 106.6052,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Văn Thiện",
+    "contact": "0357 689 682",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhtridong",
+    "name": "Chi hội Bình Trị Đông",
+    "address": "758 Tỉnh Lộ 10, Phường Bình Trị Đông, Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7655,
+    "longitude": 106.6042,
+    "serviceTimes": [
+      "07:00",
+      "09:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trần Huỳnh Quốc Việt",
+    "contact": "028 3762 3521",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhhung",
+    "name": "Chi hội Bình Hưng",
+    "address": "Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7251,
+    "longitude": 106.6652,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trần Thuyên",
+    "contact": "0965 620 701",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhchau-bc",
+    "name": "Chi hội Bình Châu (Bình Chánh)",
+    "address": "Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.6512,
+    "longitude": 106.5512,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Văn Hiệp",
+    "contact": "0942 261 953",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-gomay",
+    "name": "Chi hội Gò Mây",
+    "address": "Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.8121,
+    "longitude": 106.5912,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Nguyễn Thái Dương",
+    "contact": "0792 202 261",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-binhhunghoa",
+    "name": "Điểm nhóm Bình Hưng Hòa",
+    "address": "Đường Bình Long, Phường Bình Hưng Hòa, Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7921,
+    "longitude": 106.6112,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Truyền đạo Võ Đông Dương",
+    "contact": "028 3549 0048",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phubinh",
+    "name": "Chi hội Phú Bình",
+    "address": "Quận Tân Phú, TP.HCM",
+    "district": "Quận Tân Phú",
+    "latitude": 10.7812,
+    "longitude": 106.6352,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Lê Trần Duy Thạnh",
+    "contact": "0933 983 391",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thanhda",
+    "name": "Chi hội Thanh Đa",
+    "address": "Quận Bình Thạnh, TP.HCM",
+    "district": "Quận Bình Thạnh",
+    "latitude": 10.8151,
+    "longitude": 106.7152,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lâm Hữu Phúc",
+    "contact": "0909 558 746",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thinghe",
+    "name": "Chi hội Thị Nghè",
+    "address": "Quận Bình Thạnh, TP.HCM",
+    "district": "Quận Bình Thạnh",
+    "latitude": 10.7951,
+    "longitude": 106.7052,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Vũ Việt Anh",
+    "contact": "028 3899 0910",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-govap",
+    "name": "Chi hội Gò Vấp",
+    "address": "548 Lê Quang Định, Phường 1, Quận Gò Vấp, TP.HCM",
+    "district": "Quận Gò Vấp",
+    "latitude": 10.8221,
+    "longitude": 106.6852,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Huỳnh Công Chính",
+    "contact": "028 3895 4209",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-dongtam",
+    "name": "Điểm nhóm Đồng Tâm",
+    "address": "Quận Gò Vấp, TP.HCM",
+    "district": "Quận Gò Vấp",
+    "latitude": 10.8351,
+    "longitude": 106.6712,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Nữ truyền đạo Võ Thị Triết Lý",
+    "contact": "0917 443 605",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thongtayhoi",
+    "name": "Chi hội Thông Tây Hội",
+    "address": "849 Quang Trung, Phường 12, Quận Gò Vấp, TP.HCM",
+    "district": "Quận Gò Vấp",
+    "latitude": 10.8354,
+    "longitude": 106.6582,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lê An Khương",
+    "contact": "028 3895 8648",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-dongthanh",
+    "name": "Chi hội Đông Thạnh",
+    "address": "Xã Đông Thạnh, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8751,
+    "longitude": 106.6452,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lê An Khương (Kiêm nhiệm)",
+    "contact": "0908 292 889",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-giadinh",
+    "name": "Chi hội Gia Định",
+    "address": "109 Phan Đăng Lưu, Phường 7, Quận Phú Nhuận, TP.HCM",
+    "district": "Quận Phú Nhuận",
+    "latitude": 10.8012,
+    "longitude": 106.6854,
+    "serviceTimes": [
+      "06:30",
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Ngọc Tốt",
+    "contact": "028 3990 1629",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phuthohoa",
+    "name": "Chi hội Phú Thọ Hòa",
+    "address": "Quận Tân Phú, TP.HCM",
+    "district": "Quận Tân Phú",
+    "latitude": 10.7851,
+    "longitude": 106.6312,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lê Đình Trung",
+    "contact": "028 3865 1412",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanbinh",
+    "name": "Chi hội Tân Bình",
+    "address": "406 Trường Chinh, Phường 13, Quận Tân Bình, TP.HCM",
+    "district": "Quận Tân Bình",
+    "latitude": 10.8031,
+    "longitude": 106.6412,
+    "serviceTimes": [
+      "06:45",
+      "08:45",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Quốc Oai",
+    "contact": "028 3849 5027",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-xuanthoi",
+    "name": "Điểm nhóm Xuân Thới",
+    "address": "Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8512,
+    "longitude": 106.5912,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Nguyễn Quốc Oai (Kiêm nhiệm)",
+    "contact": "028 3849 5027",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tantru",
+    "name": "Chi hội Tân Trụ",
+    "address": "Quận Tân Bình, TP.HCM",
+    "district": "Quận Tân Bình",
+    "latitude": 10.8151,
+    "longitude": 106.6452,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Tôn Thành Công",
+    "contact": "0903 701 536",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanphu",
+    "name": "Chi hội Tân Phú",
+    "address": "302 Nguyễn Sơn, Phường Phú Thọ Hòa, Quận Tân Phú, TP.HCM",
+    "district": "Quận Tân Phú",
+    "latitude": 10.7852,
+    "longitude": 106.6261,
+    "serviceTimes": [
+      "06:45",
+      "08:45",
+      "19:00"
+    ],
+    "pastor": "Mục sư Mã Phúc Hiệp",
+    "contact": "028 3860 5803",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "hn-tanthoihiep",
+    "name": "Hội nhánh Tân Thới Hiệp",
+    "address": "Quận 12, TP.HCM",
+    "district": "Quận 12",
+    "latitude": 10.8651,
+    "longitude": 106.6552,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Nữ truyền đạo Ngô Thị Kiều Oanh",
+    "contact": "0989 034 765",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "hn-vinhlocb",
+    "name": "Hội nhánh Vĩnh Lộc B",
+    "address": "Xã Vĩnh Lộc B, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.8012,
+    "longitude": 106.5681,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Nữ truyền đạo Ngô Kim Khoa",
+    "contact": "0914 914 855",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanthoihoa",
+    "name": "Chi hội Tân Thới Hòa",
+    "address": "Quận Tân Phú, TP.HCM",
+    "district": "Quận Tân Phú",
+    "latitude": 10.7681,
+    "longitude": 106.6212,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phan Minh Nghĩa",
+    "contact": "0358 848 183",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-taythanh",
+    "name": "Chi hội Tây Thạnh",
+    "address": "Quận Tân Phú, TP.HCM",
+    "district": "Quận Tân Phú",
+    "latitude": 10.8121,
+    "longitude": 106.6252,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trần Long Quang",
+    "contact": "028 6262 2329",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thuduc",
+    "name": "Chi hội Thủ Đức",
+    "address": "156 Tô Ngọc Vân, Phường Linh Đông, TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8562,
+    "longitude": 106.7531,
+    "serviceTimes": [
+      "06:00",
+      "09:00"
+    ],
+    "pastor": "Mục sư Đỗ Việt Hùng",
+    "contact": "028 3896 3485",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-hiepbinhchanh",
+    "name": "Chi hội Hiệp Bình Chánh",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8251,
+    "longitude": 106.7152,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Lê Hoài Tưởng",
+    "contact": "0987 773 382",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-hiepbinhphuoc",
+    "name": "Chi hội Hiệp Bình Phước",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8451,
+    "longitude": 106.7152,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Lê Hoài Tưởng",
+    "contact": "0987 773 382",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhchieu",
+    "name": "Chi hội Bình Chiểu",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8851,
+    "longitude": 106.7352,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Thương",
+    "contact": "0397 431 923",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-linhxuan",
+    "name": "Chi hội Linh Xuân",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8751,
+    "longitude": 106.7652,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Đào Văn Hoa",
+    "contact": "0908 515 889",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-anha",
+    "name": "Chi hội An Hạ",
+    "address": "Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 10.9151,
+    "longitude": 106.5152,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Huỳnh Văn Nhúm",
+    "contact": "0917 818 135",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-vinhloca",
+    "name": "Chi hội Vĩnh Lộc A",
+    "address": "Xã Vĩnh Lộc A, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.8151,
+    "longitude": 106.5652,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Dương Thanh Nguyên",
+    "contact": "0918 309 624",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-leminhxuan",
+    "name": "Chi hội Lê Minh Xuân",
+    "address": "Xã Lê Minh Xuân, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7512,
+    "longitude": 106.5352,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trương Công Minh",
+    "contact": "0973 144 161",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-vinhloc",
+    "name": "Chi hội Vĩnh Lộc",
+    "address": "Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.7951,
+    "longitude": 106.5552,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Phạm Phước Ân",
+    "contact": "0983 412 644",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tantuc",
+    "name": "Chi hội Tân Túc",
+    "address": "Thị trấn Tân Túc, Huyện Bình Chánh, TP.HCM",
+    "district": "Huyện Bình Chánh",
+    "latitude": 10.6851,
+    "longitude": 106.5852,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Dương Thanh Quang",
+    "contact": "028 3620 5040",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhkhanh",
+    "name": "Chi hội Bình Khánh",
+    "address": "Xã Bình Khánh, Huyện Nhà Bè, TP.HCM",
+    "district": "Huyện Nhà Bè",
+    "latitude": 10.6512,
+    "longitude": 106.7252,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phan Đức Thùy",
+    "contact": "0909 205 697",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phuocloc",
+    "name": "Chi hội Phước Lộc",
+    "address": "483/19 Đào Sư Tích, Ấp 11, Huyện Nhà Bè, TP.HCM",
+    "district": "Huyện Nhà Bè",
+    "latitude": 10.7012,
+    "longitude": 106.7112,
+    "serviceTimes": [
+      "08:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Đỗ Đăng Khoa",
+    "contact": "0947 348 222",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-phuockien",
+    "name": "Chi hội Phước Kiển",
+    "address": "1236/22 Lê Văn Lương, Ấp 3, Huyện Nhà Bè, TP.HCM",
+    "district": "Huyện Nhà Bè",
+    "latitude": 10.7081,
+    "longitude": 106.7021,
+    "serviceTimes": [
+      "07:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Nguyễn Ngọc Thiên Ân",
+    "contact": "0908 866 682",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thuthiem",
+    "name": "Chi hội Thủ Thiêm",
+    "address": "TP. Thủ Đức (Quận 2 cũ), TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.7851,
+    "longitude": 106.7252,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trương Văn Ngành",
+    "contact": "0903 625 169",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thanhmyloi",
+    "name": "Chi hội Thạnh Mỹ Lợi",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.7651,
+    "longitude": 106.7552,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Hùng Dũng",
+    "contact": "0909 459 904",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-tamphu",
+    "name": "Điểm nhóm Tam Phú",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8612,
+    "longitude": 106.7412,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Trương Văn Ngành (Kiêm nhiệm)",
+    "contact": "0903 625 169",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phuhuu",
+    "name": "Điểm nhóm Phú Hữu",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.7951,
+    "longitude": 106.7852,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Trương Văn Ngành (Kiêm nhiệm)",
+    "contact": "0903 625 169",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-truongthanh",
+    "name": "Điểm nhóm Trường Thạnh",
+    "address": "TP. Thủ Đức, TP.HCM",
+    "district": "TP. Thủ Đức",
+    "latitude": 10.8251,
+    "longitude": 106.8252,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Trương Văn Ngành (Kiêm nhiệm)",
+    "contact": "0903 625 169",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-benduoc",
+    "name": "Chi hội Bến Dược",
+    "address": "Xã An Phú, Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 11.0512,
+    "longitude": 106.4512,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phạm Khắc Lĩnh",
+    "contact": "028 3794 7209",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-cuchi",
+    "name": "Chi hội Củ Chi",
+    "address": "369B Phan Văn Khải, Xã Tân An Hội, Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 10.9751,
+    "longitude": 106.5012,
+    "serviceTimes": [
+      "08:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nguyễn Duy Thiên Ân",
+    "contact": "028 3791 4214",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanthanhdong",
+    "name": "Chi hội Tân Thạnh Đông",
+    "address": "Tỉnh lộ 15, Xã Tân Thạnh Đông, Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 10.9512,
+    "longitude": 106.6012,
+    "serviceTimes": [
+      "08:00",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phan Khắc Hùng",
+    "contact": "0906 271 603",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binhmy",
+    "name": "Chi hội Bình Mỹ",
+    "address": "Xã Bình Mỹ, Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 10.9151,
+    "longitude": 106.6152,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Phan Bửu Sơn",
+    "contact": "0846 558 070",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanphutrung",
+    "name": "Chi hội Tân Phú Trung",
+    "address": "Quốc lộ 22, Xã Tân Phú Trung, Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 10.9212,
+    "longitude": 106.5512,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Vũ Hoàng Thiên Ân",
+    "contact": "0982 840 340",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tanxuan",
+    "name": "Chi hội Tân Xuân",
+    "address": "Xã Tân Xuân, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8851,
+    "longitude": 106.6052,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Lê Văn Như Kỷ",
+    "contact": "0977 268 880",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-phamvancoi",
+    "name": "Điểm nhóm Phạm Văn Cội",
+    "address": "Xã Phạm Văn Cội, Huyện Củ Chi, TP.HCM",
+    "district": "Huyện Củ Chi",
+    "latitude": 11.0151,
+    "longitude": 106.5352,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Lê Văn Như Kỷ (Kiêm nhiệm)",
+    "contact": "0977 268 880",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-xuanthoison",
+    "name": "Điểm nhóm Xuân Thới Sơn",
+    "address": "Xã Xuân Thới Sơn, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8651,
+    "longitude": 106.5752,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Lê Văn Như Kỷ (Kiêm nhiệm)",
+    "contact": "0977 268 880",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-tanhiep",
+    "name": "Điểm nhóm Tân Hiệp",
+    "address": "Xã Tân Hiệp, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8951,
+    "longitude": 106.5852,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Lê Văn Như Kỷ (Kiêm nhiệm)",
+    "contact": "0977 268 880",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-trungchanh",
+    "name": "Điểm nhóm Trung Chánh",
+    "address": "Xã Trung Chánh, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8651,
+    "longitude": 106.6152,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Lê Văn Như Kỷ (Kiêm nhiệm)",
+    "contact": "0977 268 880",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-thoitamthon",
+    "name": "Chi hội Thới Tam Thôn",
+    "address": "Xã Thới Tam Thôn, Huyện Hóc Môn, TP.HCM",
+    "district": "Huyện Hóc Môn",
+    "latitude": 10.8912,
+    "longitude": 106.6212,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Huỳnh Khương Thọ",
+    "contact": "028 6271 5514",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-tantaylan",
+    "name": "Chi hội Tân Tây Lân",
+    "address": "Quận Bình Tân, TP.HCM",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7851,
+    "longitude": 106.5952,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Nhiệm chức Nguyễn Võ Kim Sơn",
+    "contact": "0768 408 918",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-andong",
+    "name": "Chi hội An Đông",
+    "address": "Quận 5, TP.HCM",
+    "district": "Quận 5",
+    "latitude": 10.7551,
+    "longitude": 106.6752,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Mục sư Trương Văn Ngành",
+    "contact": "0903 625 169",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-myphuc",
+    "name": "Điểm nhóm Mỹ Phúc",
+    "address": "TP.HCM",
+    "district": "Quận 8",
+    "latitude": 10.7212,
+    "longitude": 106.6212,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Đặc trách",
+    "contact": "028 3855 5171",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-anthoidong",
+    "name": "Điểm nhóm An Thới Đông",
+    "address": "Xã An Thới Đông, Huyện Cần Giờ, TP.HCM",
+    "district": "Huyện Cần Giờ",
+    "latitude": 10.5512,
+    "longitude": 106.8152,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Trương Văn Ngành",
+    "contact": "0903 625 169",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "dn-longhoa",
+    "name": "Điểm nhóm Long Hòa",
+    "address": "Xã Long Hòa, Huyện Cần Giờ, TP.HCM",
+    "district": "Huyện Cần Giờ",
+    "latitude": 10.4151,
+    "longitude": 106.9452,
+    "serviceTimes": [
+      "08:30"
+    ],
+    "pastor": "Mục sư Đặc trách",
+    "contact": "028 3836 7148",
+    "denomination": "HTTL Việt Nam (MN)"
+  },
+  {
+    "id": "ht-binh-chau",
+    "name": "Chi hội Bình Châu",
+    "address": "252/82 Hương Lộ 80, Khu phố 2, P. Bình Tân, TP. Hồ Chí Minh",
+    "district": "Quận Bình Tân",
+    "latitude": 10.7745,
+    "longitude": 106.6025,
+    "serviceTimes": [
+      "08:30",
+      "19:00"
+    ],
+    "pastor": "Ms Nguyễn Văn Hiệp",
+    "contact": "0942 261 953",
+    "denomination": "HTTL Việt Nam (MN)"
+  }
+]
